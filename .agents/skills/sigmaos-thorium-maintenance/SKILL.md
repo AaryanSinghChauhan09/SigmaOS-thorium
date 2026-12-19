@@ -1,6 +1,6 @@
 ---
 name: sigmaos-thorium-maintenance
-description: Maintain SigmaOS-thorium (system): SigmaOS integration for Thorium browser: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-thorium (system): SigmaOS integration for Thorium browser: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-thorium Maintenance & Parity Skill
